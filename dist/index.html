@@ -1,0 +1,8 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>CodeArena | Practice</title><link rel=stylesheet href=style.css>
+<header><strong><b>&lt;/&gt;</b> CodeArena</strong><nav><button onclick="library()">Challenges</button><button onclick="historyList()">Progress</button></nav><button id=timer onclick="toggle()">▷ Start timer</button><span id=score></span></header>
+<main><article><div class=bar><button onclick="move(-1)">‹</button><button onclick="library()" id=number></button><button onclick="move(1)">›</button><button id=mark onclick="bookmark()"></button></div><section id=problem></section></article>
+<div class=right><article><div class=bar><b>JS &nbsp; JavaScript</b><span id=save>Draft saved locally</span><button onclick="reset()">↺ Reset</button></div>
+<div class=editor><pre id=lines></pre><textarea aria-label="JavaScript solution" id=code spellcheck=false autocapitalize=off></textarea></div>
+<div class=bar><small>Ctrl + Enter to run</small><button onclick="run(0)">▷ Run samples</button><button class=primary onclick="run(1)">Submit ↗</button></div></article>
+<article><div class=bar><strong>Test console</strong><button onclick="custom()">+ Custom input</button></div><section id=result aria-live=polite></section></article></div></main>
+<dialog id=modal></dialog><script src=challenges.js></script><script src=app.js></script></html>
